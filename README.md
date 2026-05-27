@@ -1,4 +1,4 @@
-# Apuntes de Análisis Matemático I
+# Apuntes de Estructuras de Datos
 
 > Esto no es un apunte oficial de la carrera o la universidad.
 
